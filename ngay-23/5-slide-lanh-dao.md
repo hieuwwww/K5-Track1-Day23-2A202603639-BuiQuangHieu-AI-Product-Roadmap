@@ -1,24 +1,24 @@
-# 5 · Slide lộ trình cho lãnh đạo (ở nhà)
+# 5 · Slide lộ trình cho lãnh đạo
 
-> Điền theo [Nhiệm vụ 5](../docs/08-nhiem-vu-5-va-nop-bai.md). Năm ô theo đúng thứ tự, **mỗi ô tối đa 60 chữ**. Ý trên cùng là tóm tắt của các ý bên dưới: người nghe chỉ kịp nghe câu đầu vẫn biết phải quyết định gì.
+> Bản nội dung dưới đây là nội dung cho một slide; chưa có PDF/Google Slides trong repo. Mỗi ô giữ ngắn để có thể chuyển thành slide sau khi chủ repo rà soát.
 
 ## A · Năm ô của slide
 
 | Ô | Nội dung |
 |---|---|
-| 1. Kết luận | <!-- Điền: một câu: làm gì, với ai, mục tiêu bằng số, ngày quyết định --> |
-| 2. Ba việc chính | <!-- Điền: Bây giờ: … · Tiếp theo: … · Sau này: … --> |
-| 3. Cần gì | <!-- Điền: người, tiền, dữ liệu, giờ của chuyên gia --> |
-| 4. Rủi ro lớn nhất | <!-- Điền: một rủi ro và cách kiểm chứng sớm --> |
-| 5. Khi nào xem lại | <!-- Điền: ngày 30/60/90 và khi có mô hình mới --> |
+| 1. Kết luận | Duyệt pilot TinMạch cho 5 người nghe tin tiếng Việt; mục tiêu ≥ 16/20 nhiệm vụ nghe có ích để ngày 90 quyết định có tiếp tục kiểm chứng Mức 2 hay dừng. |
+| 2. Ba việc chính | Bây giờ: dựng bộ đề/trace và thử bản nghe có nguồn. Tiếp theo: kiểm chứng tự động một phần trong nhóm nguồn đã duyệt. Sau này: chỉ xem xét phát tự động có giám sát khi Mức 2 ổn định. |
+| 3. Cần gì | PO, QA, biên tập viên trực; bộ 500 ca khóa và tối đa 200 bản pilot. Trần biến phí đề xuất 2.100.000đ; chấm 500 ca × 2 phút tương đương khoảng 16 giờ 40 phút theo giả định NV3. |
+| 4. Rủi ro lớn nhất | Bản nghe sai dữ kiện nhưng người nghe tin. Kiểm 500 ca, yêu cầu 0 lỗi nghiêm trọng trước cổng và dừng phát ngay nếu có ≥ 1 bản sai nghiêm trọng đã phát. |
+| 5. Khi nào xem lại | Ngày 30 kiểm bộ đề/độ trễ; ngày 60 xác nhận cổng; ngày 90 quyết định pilot tiếp. Chạy lại bộ đề và tính chi phí khi có mô hình mới hoặc mô hình hiện tại bị báo ngừng. |
 
 ## B · Slide
 
-- Link hoặc file slide: <!-- Điền: đường dẫn Google Slides/Canva ở chế độ ai có link đều xem được, hoặc file trong repo, ví dụ ngay-23/slide-lanh-dao.pdf hoặc [Slide](slide-lanh-dao.pdf) -->
+- Link hoặc file slide: [Slide lộ trình TinMạch (PDF)](slide-lanh-dao.pdf)
 
 ## C · Tập trả lời hai câu hỏi của lãnh đạo
 
 | Câu hỏi | Câu trả lời của tôi |
 |---|---|
-| Bao giờ xong? | <!-- Điền: ngày giao cho tầng Bây giờ, ngày ra quyết định cho tầng Tiếp theo, tầng Sau này chỉ nêu điều kiện --> |
-| Nếu sai thì sao? | <!-- Điền: điều kiện dừng, khi nào báo trước, mức lỗ tối đa --> |
+| Bao giờ xong? | Ngày 60 bàn giao bộ bằng chứng và kết quả cổng Mức 1; ngày 90 quyết định có tiếp tục kiểm chứng Mức 2. Nếu tiếp tục, ngày 180 mới quyết định chuyển mức hay giữ Mức 1. Tầng Sau này chỉ xem xét khi Mức 2 ổn định, có người trực và diễn tập gỡ đạt. |
+| Nếu sai thì sao? | Báo ngay khi có lỗi nghiêm trọng đã phát và dừng phát; ngày 60 báo sớm nếu chưa qua cổng, giữ Mức 0. Ngày 90 nếu dưới 16/20 nhiệm vụ nghe có ích thì dừng tuyển mới, lùi Mức 0. Trần biến phí pilot đề xuất 2.100.000đ; đây là giới hạn kế hoạch, cần PO xác nhận trước khi chi. |
